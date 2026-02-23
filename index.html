@@ -20,14 +20,14 @@
                                             Vinayak Gupta
                                         </p>
                                         <p>
-                                          I'm a first-year Ph.D. student at the University of Maryland, College Park, advised by <a href="https://jbhuang0604.github.io/">Prof. Jia-Bin Huang</a>. <br>
+                                          I'm a first-year Ph.D. student at the University of Maryland, College Park, advised by <a href="https://jbhuang0604.github.io/">Prof. Jia-Bin Huang</a>. I have the privilege of collaborating closely with <a href="https://shenlong.web.illinois.edu/">Prof. Shenlong Wang</a> and <a href="https://anandbhattad.github.io/">Prof. Anand Bhattad</a> <br>
                                           Before UMD, I completed my Dual Degree (B.Tech + M.Tech) in Electrical Engineering at IIT Madras, where I worked with <a href="https://www.ee.iitm.ac.in/kmitra/">Prof. Kaushik Mitra</a> in the Computational Imaging Lab. <br>
                                         </p>
                                         <p>
-                                          I've spent summers at IIIT Hyderabad and UIUC where I worked with <a href="https://scholar.google.co.in/citations?hl=en&user=3HKjt_IAAAAJ&view_op=list_works&sortby=pubdate">Prof P.J. Narayanan</a> (IIITH) in 2023, and in 2024, with <a href="https://yxw.cs.illinois.edu/">Prof Yuxiong Wang</a> (UIUC). For my Master's thesis, I collaborated with Prof Kaushik Mitra and <a href="https://www.ece.cmu.edu/directory/bios/sankaranarayanan-aswin.html">Prof Aswin Sankaranarayanan</a> (CMU) working on imaging and graphics. <br>
+                                          I've spent summers at IIIT Hyderabad and UIUC where I worked with <a href="https://scholar.google.co.in/citations?hl=en&user=3HKjt_IAAAAJ&view_op=list_works&sortby=pubdate">Prof P.J. Narayanan</a> (IIITH) in 2023, and in 2024, with <a href="https://yxw.cs.illinois.edu/">Prof Yuxiong Wang</a> (UIUC). For my Master's thesis, I collaborated with <a href="https://www.ece.cmu.edu/directory/bios/sankaranarayanan-aswin.html">Prof Aswin Sankaranarayanan</a> (CMU) working on imaging and graphics. <br>
                                         </p>
                                         <p>
-                                          Thrilled to be trading sleep for citations — my sleep schedule has already submitted its resignation!!! 
+                                          Thrilled to be trading sleep for citations. My sleep schedule has already submitted its resignation!!! 
                                         </p>
                                         <p style="text-align:center">
                                             <a href="mailto:vinayakg@umd.edu">Email</a> &nbsp;/&nbsp;
@@ -45,6 +45,7 @@
                         </table>
                         <span><h2>News</h2>
                         <ul>
+                          <li>[2026/02] 🎉 <b>GenWildSplat</b> accepted at <b>CVPR 2026</b>.</li>
                           <li>[2025/09] 👥 Attended ICCV 2025 held in Honolulu, Hawaii🤙.</li>
                           <li>[2025/09] 🎓 Started Ph.D. at <b>University of Maryland, College Park</b> under Prof. Jia-Bin Huang.</li>
                           <li>[2025/07] 🗣️ <b>PhotonSplat</b> was presented at <b>ICCP 2025</b> by <a href="https://www.ece.cmu.edu/directory/bios/sankaranarayanan-aswin.html" target="_blank">Prof. Aswin Sankaranarayanan</a>. <a href="https://www.youtube.com/watch?v=Udp0ViuS9nY&t=4003s" target="_blank">🎥 Talk</a></li>
@@ -68,6 +69,51 @@
                         </table>
                         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                             <tbody>
+                              <tr onmouseout="genwildsplat_stop()" onmouseover="genwildsplat_start()">
+                                <td style="padding:5px;width:25%;vertical-align:middle">
+                                    <div id='genwildsplat_after' class='hidden'>
+                                      <video width="160" autoplay loop muted playsinline>
+                                        <source src="images/genwildsplat.mp4" type="video/mp4">
+                                      </video>
+                                    </div>
+                                    <div id='genwildsplat_before'>
+                                      <img src="images/genwildsplat.png" width="160">
+                                    </div>
+                                    <script type="text/javascript">
+                                        function genwildsplat_start() {
+                                          document.getElementById('genwildsplat_after').style.display = 'inline';
+                                          document.getElementById('genwildsplat_before').style.display = 'none';
+                                          var vid = document.querySelector('#genwildsplat_after video');
+                                          if (vid) vid.playbackRate = 2.0;
+                                        }
+                                        
+                                        function genwildsplat_stop() {
+                                          document.getElementById('genwildsplat_after').style.display = 'none';
+                                          document.getElementById('genwildsplat_before').style.display = 'inline';
+                                        }
+                                        genwildsplat_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:5px;width:75%;vertical-align:middle">
+                                    <span class="papertitle">GenWildSplat: Generalizable Sparse-View 3D Reconstruction from Unconstrained Images</span>
+                                    </a>
+                                    <br>
+                                    <b>Vinayak Gupta</b>,&nbsp;
+                                    <a href="https://chih-hao-lin.github.io/">Chih-Hao Lin</a>,&nbsp;
+                                    <a href="https://shenlong.web.illinois.edu/">Shenlong Wang</a>,&nbsp;
+                                    <a href="https://anandbhattad.github.io/">Anand Bhattad</a>,&nbsp;
+                                    <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>,&nbsp;<br>  
+                                    <em>CVPR 2026. </em>
+                                    <br>
+                                    <a href="https://genwildsplat.github.io/">project</a>&nbsp; / &nbsp;
+                                    <a href="https://genwildsplat.github.io/">pdf</a>&nbsp; / &nbsp;
+                                    <a href="bibs/genwildsplat.txt">bib</a>
+                                    <img src="https://img.shields.io/github/stars/genwildsplat/genwildsplat.github.io?style=social&logo=github" style="width: 70px;">
+
+                                    <p></p>
+                                    <p>GenWildSplat is a feed-forward in-the-wild scene reconstruction from sparse unposed views. </p>
+                                </td>
+                              </tr>
                               <tr onmouseout="paintscene4d_stop()" onmouseover="paintscene4d_start()">
                                 <td style="padding:5px;width:25%;vertical-align:middle">
                                     <div id='paintscene4d_after' class='hidden'><img src="images/paintscene4d.gif" width="160"></div>
@@ -105,128 +151,6 @@
                                     <p>PaintScene4D is a training-free, efficient text-to-4D scene generation framework that leverages video models for realistic, scene-level generation with controllable camera trajectories. </p>
                                 </td>
                               </tr>
-                              <tr onmouseout="flaregs_stop()" onmouseover="flaregs_start()">
-                                <td style="padding:5px;width:25%;vertical-align:middle">
-                                    <div id='flaregs_after' class='hidden'><img src="images/flaregs.png" width="160"></div>
-                                    <div id='flaregs_before'>
-                                      <img src="images/flaregs.png" width="160">
-                                    </div>
-                                    <script type="text/javascript">
-                                        function flaregs_start() {
-                                          document.getElementById('flaregs_after').style.display = 'inline';
-                                          document.getElementById('flaregs_before').style.display = 'none';
-                                        }
-                                        
-                                        function flaregs_stop() {
-                                          document.getElementById('flaregs_after').style.display = 'none';
-                                          document.getElementById('flaregs_before').style.display = 'inline';
-                                        }
-                                        flaregs_stop()
-                                    </script>
-                                </td>
-                                <td style="padding:5px;width:75%;vertical-align:middle">
-                                    <span class="papertitle">FlareGS: 4D Flare Removal using Gaussian Splatting for Urban Scenes</span>
-                                    </a>
-                                    <br>
-                                    <a href="https://www.linkedin.com/in/mayank-chandak-8abb382ab/?originalSubdomain=in">Mayank Chandak</a>,&nbsp;
-                                    <a href="https://saisriteja.github.io/">Sai Sri Teja Kuppa</a>&nbsp;
-                                    <a href="https://gopirajumatta.github.io/gopirajumatta/">Gopi Raju Matta</a>,&nbsp;                                    
-                                    <b>Vinayak Gupta</b>,&nbsp;
-                                    <a href="https://www.ee.iitm.ac.in/kmitra/">Kaushik Mitra</a>&nbsp;<br> 
-                                    <em>ICCVW 2025. </em>
-                                    <br>
-                                    <a href="https://vinayak-vg.github.io/">project</a>&nbsp; / &nbsp;
-                                    <a href="https://vinayak-vg.github.io/">pdf</a>&nbsp; / &nbsp;
-                                    <a href="https://vinayak-vg.github.io/">code</a>&nbsp; / &nbsp;
-                                    <a href="bibs/flaregs.txt">bib</a>
-                                    <!-- <img src="https://img.shields.io/github/stars/paintscene4d/paintscene4d.github.io?style=social&logo=github" style="width: 70px;"> -->
-
-                                    <p></p>
-                                    <p>We propose the first framework to model and remove reflective flares in driving videos using depth-guided learning and multi-view consistency. </p>
-                                </td>
-                              </tr>
-                              <tr onmouseout="photonsplat_stop()" onmouseover="photonsplat_start()">
-                                <td style="padding:5px;width:25%;vertical-align:middle">
-                                    <div id='photonsplat_after' class='hidden'><img src="images/photonsplat.gif" width="160"></div>
-                                    <div id='photonsplat_before'>
-                                      <img src="images/photonsplat.png" width="160">
-                                    </div>
-                                    <script type="text/javascript">
-                                        function photonsplat_start() {
-                                          document.getElementById('photonsplat_after').style.display = 'inline';
-                                          document.getElementById('photonsplat_before').style.display = 'none';
-                                        }
-                                        
-                                        function photonsplat_stop() {
-                                          document.getElementById('photonsplat_after').style.display = 'none';
-                                          document.getElementById('photonsplat_before').style.display = 'inline';
-                                        }
-                                        photonsplat_stop()
-                                    </script>
-                                </td>
-                                <td style="padding:5px;width:75%;vertical-align:middle">
-                                    <span class="papertitle">PhotonSplat: 3D Scene Reconstruction and Colorization from SPAD Sensors</span>
-                                    </a>
-                                    <br>
-                                    <a href="https://saisriteja.github.io/">Sai Sri Teja Kuppa*</a>,&nbsp;
-                                    <a href="https://sreevidya22.github.io/">Sreevidya Chintalapati*</a>,&nbsp;
-                                    <b>Vinayak Gupta*</b>,&nbsp;
-                                    <a href="https://mukundvarmat.github.io/">Mukund Varma T</a>,&nbsp;
-                                    <a href="https://haejoonlee.com/">Haejoon Lee</a>,&nbsp;
-                                    <a href="https://www.ece.cmu.edu/directory/bios/sankaranarayanan-aswin.html">Aswin Sankaranarayanan</a>,&nbsp;
-                                    <a href="https://www.ee.iitm.ac.in/kmitra/">Kaushik Mitra</a>&nbsp;<br> 
-                                    <em>ICCP 2025. </em>
-                                    <br>
-                                    <a href="https://vinayak-vg.github.io/PhotonSplat/">project</a>&nbsp; / &nbsp;
-                                    <a href="https://arxiv.org/abs/2506.21680">pdf</a>&nbsp; / &nbsp;
-                                    <a href="https://github.com/Vinayak-VG/PhotonSplat">code</a>&nbsp; / &nbsp;
-                                    <a href="bibs/photonsplat.txt">bib</a>
-                                    <img src="https://img.shields.io/github/stars/Vinayak-VG/PhotonSplat?style=social&logo=github" style="width: 70px;">
-                                    <p></p>
-                                    <p>PhotonSplat reconstructs static and dynamic 3D scenes from noisy SPAD binary images with 3D spatial filtering, flexible colorization, and the PhotonScenes dataset. </p>
-                                </td>
-                              </tr>
-                              <tr onmouseout="ganesh_stop()" onmouseover="ganesh_start()">
-                                <td style="padding:5px;width:25%;vertical-align:middle">
-                                    <div id='ganesh_after' class='hidden'><img src="images/ganesh-teaser.gif" width="160"></div>
-                                    <div id='ganesh_before'>
-                                      <img src="images/ganesh-teaser.png" width="160">
-                                    </div>
-                                    <script type="text/javascript">
-                                        function ganesh_start() {
-                                          document.getElementById('ganesh_after').style.display = 'inline';
-                                          document.getElementById('ganesh_before').style.display = 'none';
-                                        }
-                                        
-                                        function ganesh_stop() {
-                                          document.getElementById('ganesh_after').style.display = 'none';
-                                          document.getElementById('ganesh_before').style.display = 'inline';
-                                        }
-                                        ganesh_stop()
-                                    </script>
-                                </td>
-                                <td style="padding:5px;width:75%;vertical-align:middle">
-                                    <span class="papertitle">GANESH: Generalizable NeRFs for Lensless Imaging</span>
-                                    </a>
-                                    <br>
-                                    <a href="https://rakesh-123-cryp.github.io/Rakesh.github.io/">Rakesh Raj*</a>,&nbsp;
-                                    <a href="https://www.linkedin.com/in/akshat-kaimal">Akshat Kaimal*</a>,&nbsp;
-                                    <a href="https://www.linkedin.com/in/badhri7897">Badhri Narayanan KV*</a>,&nbsp;
-                                    <b>Vinayak Gupta</b>,&nbsp;
-                                    <a href="https://rohitchoudharymanth.github.io/">Rohit Chowdhary</a>,&nbsp;
-                                    <a href="https://www.snuchennai.edu.in/faculty/dr-s-chandrakala/">Chandrakala S</a>,&nbsp;
-                                    <a href="https://www.ee.iitm.ac.in/kmitra/">Kaushik Mitra</a>&nbsp;<br> 
-                                    <em>WACV 2025. </em>
-                                    <br>
-                                    <a href="https://rakesh-123-cryp.github.io/Rakesh.github.io/static/index.html">project</a>&nbsp; / &nbsp;
-                                    <a href="https://arxiv.org/abs/2411.04810">pdf</a>&nbsp; / &nbsp;
-                                    <a href="https://github.com/Rakesh-123-cryp/GNT-For_Lensless_Images">code</a>&nbsp; / &nbsp;
-                                    <a href="bibs/ganesh.txt">bib</a>
-                                    <!-- <img src="https://img.shields.io/github/stars/MukundVarmaT/Lift3D?style=social&logo=github" style="width: 80px;"> -->
-                                    <p></p>
-                                    <p>GANESH enables refinement and novel view synthesis from multi-view lensless images with on-the-fly inference, scene tuning, and the we release the LenslessScenes dataset. </p>
-                                </td>
-                              </tr>
                               <tr onmouseout="gaura_stop()" onmouseover="gaura_start()">
                                 <td style="padding:5px;width:25%;vertical-align:middle">
                                     <div id='gaura_after' class='hidden'><img src="images/gaura_after.gif" width="160"></div>
@@ -238,7 +162,7 @@
                                           document.getElementById('gaura_after').style.display = 'inline';
                                           document.getElementById('gaura_before').style.display = 'none';
                                         }
-                                        
+
                                         function gaura_stop() {
                                           document.getElementById('gaura_after').style.display = 'none';
                                           document.getElementById('gaura_before').style.display = 'inline';
@@ -277,7 +201,7 @@
                                           document.getElementById('gsn_after').style.display = 'inline';
                                           document.getElementById('gsn_before').style.display = 'none';
                                         }
-                                        
+
                                         function gsn_stop() {
                                           document.getElementById('gsn_after').style.display = 'none';
                                           document.getElementById('gsn_before').style.display = 'inline';
@@ -302,6 +226,128 @@
                                     <img src="https://img.shields.io/github/stars/Vinayak-VG/GSN?style=social&logo=github" style="width: 70px;">
                                     <p></p>
                                     <p>Transformer-based feature distillation enables generalizable Radiance Fields for 3D reconstruction and multi-view segmentation. </p>
+                                </td>
+                              </tr>
+                              <tr onmouseout="photonsplat_stop()" onmouseover="photonsplat_start()">
+                                <td style="padding:5px;width:25%;vertical-align:middle">
+                                    <div id='photonsplat_after' class='hidden'><img src="images/photonsplat.gif" width="160"></div>
+                                    <div id='photonsplat_before'>
+                                      <img src="images/photonsplat.png" width="160">
+                                    </div>
+                                    <script type="text/javascript">
+                                        function photonsplat_start() {
+                                          document.getElementById('photonsplat_after').style.display = 'inline';
+                                          document.getElementById('photonsplat_before').style.display = 'none';
+                                        }
+
+                                        function photonsplat_stop() {
+                                          document.getElementById('photonsplat_after').style.display = 'none';
+                                          document.getElementById('photonsplat_before').style.display = 'inline';
+                                        }
+                                        photonsplat_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:5px;width:75%;vertical-align:middle">
+                                    <span class="papertitle">PhotonSplat: 3D Scene Reconstruction and Colorization from SPAD Sensors</span>
+                                    </a>
+                                    <br>
+                                    <a href="https://saisriteja.github.io/">Sai Sri Teja Kuppa*</a>,&nbsp;
+                                    <a href="https://sreevidya22.github.io/">Sreevidya Chintalapati*</a>,&nbsp;
+                                    <b>Vinayak Gupta*</b>,&nbsp;
+                                    <a href="https://mukundvarmat.github.io/">Mukund Varma T</a>,&nbsp;
+                                    <a href="https://haejoonlee.com/">Haejoon Lee</a>,&nbsp;
+                                    <a href="https://www.ece.cmu.edu/directory/bios/sankaranarayanan-aswin.html">Aswin Sankaranarayanan</a>,&nbsp;
+                                    <a href="https://www.ee.iitm.ac.in/kmitra/">Kaushik Mitra</a>&nbsp;<br>
+                                    <em>ICCP 2025. </em>
+                                    <br>
+                                    <a href="https://vinayak-vg.github.io/PhotonSplat/">project</a>&nbsp; / &nbsp;
+                                    <a href="https://arxiv.org/abs/2506.21680">pdf</a>&nbsp; / &nbsp;
+                                    <a href="https://github.com/Vinayak-VG/PhotonSplat">code</a>&nbsp; / &nbsp;
+                                    <a href="bibs/photonsplat.txt">bib</a>
+                                    <img src="https://img.shields.io/github/stars/Vinayak-VG/PhotonSplat?style=social&logo=github" style="width: 70px;">
+                                    <p></p>
+                                    <p>PhotonSplat reconstructs static and dynamic 3D scenes from noisy SPAD binary images with 3D spatial filtering, flexible colorization, and the PhotonScenes dataset. </p>
+                                </td>
+                              </tr>
+                              <tr onmouseout="ganesh_stop()" onmouseover="ganesh_start()">
+                                <td style="padding:5px;width:25%;vertical-align:middle">
+                                    <div id='ganesh_after' class='hidden'><img src="images/ganesh-teaser.gif" width="160"></div>
+                                    <div id='ganesh_before'>
+                                      <img src="images/ganesh-teaser.png" width="160">
+                                    </div>
+                                    <script type="text/javascript">
+                                        function ganesh_start() {
+                                          document.getElementById('ganesh_after').style.display = 'inline';
+                                          document.getElementById('ganesh_before').style.display = 'none';
+                                        }
+
+                                        function ganesh_stop() {
+                                          document.getElementById('ganesh_after').style.display = 'none';
+                                          document.getElementById('ganesh_before').style.display = 'inline';
+                                        }
+                                        ganesh_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:5px;width:75%;vertical-align:middle">
+                                    <span class="papertitle">GANESH: Generalizable NeRFs for Lensless Imaging</span>
+                                    </a>
+                                    <br>
+                                    <a href="https://rakesh-123-cryp.github.io/Rakesh.github.io/">Rakesh Raj*</a>,&nbsp;
+                                    <a href="https://www.linkedin.com/in/akshat-kaimal">Akshat Kaimal*</a>,&nbsp;
+                                    <a href="https://www.linkedin.com/in/badhri7897">Badhri Narayanan KV*</a>,&nbsp;
+                                    <b>Vinayak Gupta</b>,&nbsp;
+                                    <a href="https://rohitchoudharymanth.github.io/">Rohit Chowdhary</a>,&nbsp;
+                                    <a href="https://www.snuchennai.edu.in/faculty/dr-s-chandrakala/">Chandrakala S</a>,&nbsp;
+                                    <a href="https://www.ee.iitm.ac.in/kmitra/">Kaushik Mitra</a>&nbsp;<br>
+                                    <em>WACV 2025. </em>
+                                    <br>
+                                    <a href="https://rakesh-123-cryp.github.io/Rakesh.github.io/static/index.html">project</a>&nbsp; / &nbsp;
+                                    <a href="https://arxiv.org/abs/2411.04810">pdf</a>&nbsp; / &nbsp;
+                                    <a href="https://github.com/Rakesh-123-cryp/GNT-For_Lensless_Images">code</a>&nbsp; / &nbsp;
+                                    <a href="bibs/ganesh.txt">bib</a>
+                                    <!-- <img src="https://img.shields.io/github/stars/MukundVarmaT/Lift3D?style=social&logo=github" style="width: 80px;"> -->
+                                    <p></p>
+                                    <p>GANESH enables refinement and novel view synthesis from multi-view lensless images with on-the-fly inference, scene tuning, and the we release the LenslessScenes dataset. </p>
+                                </td>
+                              </tr>
+                              <tr onmouseout="flaregs_stop()" onmouseover="flaregs_start()">
+                                <td style="padding:5px;width:25%;vertical-align:middle">
+                                    <div id='flaregs_after' class='hidden'><img src="images/flaregs.png" width="160"></div>
+                                    <div id='flaregs_before'>
+                                      <img src="images/flaregs.png" width="160">
+                                    </div>
+                                    <script type="text/javascript">
+                                        function flaregs_start() {
+                                          document.getElementById('flaregs_after').style.display = 'inline';
+                                          document.getElementById('flaregs_before').style.display = 'none';
+                                        }
+
+                                        function flaregs_stop() {
+                                          document.getElementById('flaregs_after').style.display = 'none';
+                                          document.getElementById('flaregs_before').style.display = 'inline';
+                                        }
+                                        flaregs_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:5px;width:75%;vertical-align:middle">
+                                    <span class="papertitle">FlareGS: 4D Flare Removal using Gaussian Splatting for Urban Scenes</span>
+                                    </a>
+                                    <br>
+                                    <a href="https://www.linkedin.com/in/mayank-chandak-8abb382ab/?originalSubdomain=in">Mayank Chandak</a>,&nbsp;
+                                    <a href="https://saisriteja.github.io/">Sai Sri Teja Kuppa</a>&nbsp;
+                                    <a href="https://gopirajumatta.github.io/gopirajumatta/">Gopi Raju Matta</a>,&nbsp;
+                                    <b>Vinayak Gupta</b>,&nbsp;
+                                    <a href="https://www.ee.iitm.ac.in/kmitra/">Kaushik Mitra</a>&nbsp;<br>
+                                    <em>ICCVW 2025. </em>
+                                    <br>
+                                    <a href="https://vinayak-vg.github.io/">project</a>&nbsp; / &nbsp;
+                                    <a href="https://vinayak-vg.github.io/">pdf</a>&nbsp; / &nbsp;
+                                    <a href="https://vinayak-vg.github.io/">code</a>&nbsp; / &nbsp;
+                                    <a href="bibs/flaregs.txt">bib</a>
+                                    <!-- <img src="https://img.shields.io/github/stars/paintscene4d/paintscene4d.github.io?style=social&logo=github" style="width: 70px;"> -->
+
+                                    <p></p>
+                                    <p>We propose the first framework to model and remove reflective flares in driving videos using depth-guided learning and multi-view consistency. </p>
                                 </td>
                               </tr>
                               <tr onmouseout="u2nerf_stop()" onmouseover="u2nerf_start()">
@@ -353,7 +399,7 @@
                                         <ul>
                                           <li>
                                               <b>Conference Reviewer: </b><br>
-                                              3DV 2025, CVPR (2024, 25), BMVC 2024
+                                              ICLR 2026, 3DV 2025, CVPR (2024, 25, 26), BMVC 2024
                                           </li>
                                           <li>
                                               <!-- <b>Teaching Assistant (IIT Madras): </b><br>

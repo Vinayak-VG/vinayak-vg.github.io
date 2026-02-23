@@ -1,0 +1,6 @@
+@article{gupta2026genwildsplat,
+      title   = {Generalizable Sparse-View 3D Reconstruction from Unconstrained Images},
+      author = {Gupta, Vinayak and Lin, Chih-Hao and Wang, Shenlong and Bhattad, Anand and Huang, Jia-Bin},
+      conference = {CVPR 2026},
+      year    = {2026}
+    }
