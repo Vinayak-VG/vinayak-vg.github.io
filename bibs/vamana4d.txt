@@ -1,0 +1,5 @@
+@article{gupta2026vamana4d,
+      title   = {VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos},
+      author = {Gupta, Vinayak and Lee, Dae Yeol and Tiwari, Ashish and Su, Guan-Ming and Huang, Jia-Bin},
+      year    = {2026}
+    }

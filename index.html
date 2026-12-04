@@ -69,6 +69,49 @@
                         </table>
                         <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
                             <tbody>
+                              <tr onmouseout="vamana4d_stop()" onmouseover="vamana4d_start()">
+                                <td style="padding:5px;width:25%;vertical-align:middle">
+                                    <div id='vamana4d_after' class='hidden'>
+                                      <video width="160" autoplay loop muted playsinline>
+                                        <source src="images/vamana4d.mp4" type="video/mp4">
+                                      </video>
+                                    </div>
+                                    <div id='vamana4d_before'>
+                                      <img src="images/vamana4d.png" width="160">
+                                    </div>
+                                    <script type="text/javascript">
+                                        function vamana4d_start() {
+                                          document.getElementById('vamana4d_after').style.display = 'inline';
+                                          document.getElementById('vamana4d_before').style.display = 'none';
+                                          var vid = document.querySelector('#vamana4d_after video');
+                                          if (vid) vid.playbackRate = 2.0;
+                                        }
+
+                                        function vamana4d_stop() {
+                                          document.getElementById('vamana4d_after').style.display = 'none';
+                                          document.getElementById('vamana4d_before').style.display = 'inline';
+                                        }
+                                        vamana4d_stop()
+                                    </script>
+                                </td>
+                                <td style="padding:5px;width:75%;vertical-align:middle">
+                                    <span class="papertitle">VAMANA4D: Compact 4D Gaussian Splatting from Casual Videos</span>
+                                    <br>
+                                    <b>Vinayak Gupta</b>,&nbsp;
+                                    Dae Yeol Lee,&nbsp;
+                                    Ashish Tiwari,&nbsp;
+                                    Guan-Ming Su,&nbsp;
+                                    <a href="https://jbhuang0604.github.io/">Jia-Bin Huang</a>&nbsp;<br>
+                                    <em>Preprint 2026. </em>
+                                    <br>
+                                    <a href="https://vinayak-vg.github.io/">project</a>&nbsp; / &nbsp;
+                                    <a href="https://vinayak-vg.github.io/">pdf</a>&nbsp; / &nbsp;
+                                    <a href="bibs/vamana4d.txt">bib</a>
+
+                                    <p></p>
+                                    <p>VAMANA4D builds compact 4D Gaussian Splatting representations of dynamic scenes from casually captured videos. </p>
+                                </td>
+                              </tr>
                               <tr onmouseout="genwildsplat_stop()" onmouseover="genwildsplat_start()">
                                 <td style="padding:5px;width:25%;vertical-align:middle">
                                     <div id='genwildsplat_after' class='hidden'>
