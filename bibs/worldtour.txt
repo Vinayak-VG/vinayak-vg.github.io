@@ -1,0 +1,9 @@
+@misc{tahboub2026tourworldusinginternet,
+      title={Tour the World Using Internet Photos}, 
+      author={Laith Tahboub and Vinayak Gupta and Hadi Alzayer and Jia-Bin Huang},
+      year={2026},
+      eprint={2612.25140},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.25140}, 
+}
