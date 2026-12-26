@@ -84,7 +84,7 @@
                                           document.getElementById('vamana4d_after').style.display = 'inline';
                                           document.getElementById('vamana4d_before').style.display = 'none';
                                           var vid = document.querySelector('#vamana4d_after video');
-                                          if (vid) vid.playbackRate = 2.0;
+                                          if (vid) { vid.defaultPlaybackRate = 2.0; vid.playbackRate = 2.0; }
                                         }
 
                                         function vamana4d_stop() {
@@ -128,7 +128,7 @@
                                           document.getElementById('worldtour_after').style.display = 'inline';
                                           document.getElementById('worldtour_before').style.display = 'none';
                                           var vid = document.querySelector('#worldtour_after video');
-                                          if (vid) vid.playbackRate = 2.0;
+                                          if (vid) { vid.defaultPlaybackRate = 2.0; vid.playbackRate = 2.0; }
                                         }
 
                                         function worldtour_stop() {
